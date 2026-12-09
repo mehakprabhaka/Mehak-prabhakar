@@ -1,0 +1,6 @@
+{
+  "name": "Smart Presentation Planner",
+  "description": "Full-stack Node.js, Express, and SQLite presentation planning, 130 WPM rehearsal timing, and projector workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
